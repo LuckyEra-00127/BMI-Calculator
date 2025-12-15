@@ -1,0 +1,11 @@
+{
+  "name": "backend-assignment1-bmi",
+  "version": "1.0.0",
+  "description": "BMI Calculator Assignment",
+  "main": "server.js",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "author": "",
+  "license": "ISC"
+}
